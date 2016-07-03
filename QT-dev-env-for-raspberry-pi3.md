@@ -12,12 +12,14 @@ https://wiki.qt.io/RaspberryPi2EGLFS 참고
  * `sudo vi /etc/apt/sources.list`
 
 * 필요한 패키지 설치
- * `sudo apt-get update`
- * `sudo apt-get build-dep qt4-x11`
- * `sudo apt-get build-dep libqt5gui5`
- * `sudo apt-get install libudev-dev libinput-dev libts-dev libxcb-xinerama0-dev`
- * `sudo mkdir /usr/local/qt5pi`
- * `sudo chown pi:pi /usr/local/qt5pi`
+ * <pre>
+sudo apt-get update
+sudo apt-get build-dep qt4-x11
+sudo apt-get build-dep libqt5gui5
+sudo apt-get install libudev-dev libinput-dev libts-dev libxcb-xinerama0-dev
+sudo mkdir /usr/local/qt5pi
+sudo chown pi:pi /usr/local/qt5pi
+</pre>
 
 ## Host 준비 
 * toolchain
@@ -26,10 +28,12 @@ https://wiki.qt.io/RaspberryPi2EGLFS 참고
  * 'git clone https://github.com/raspberrypi/tools`
 
 * sysroot 준비 
- * 'rsync -avz pi@192.168.25.8:/lib sysroot`
- * 'rsync -avz pi@192.168.25.8:/usr/include sysroot/usr`
- * 'rsync -avz pi@192.168.25.8:/usr/lib sysroot/usr`
- * 'rsync -avz pi@192.168.25.8:/opt/vc sysroot/opt`
+ * <pre>
+rsync -avz pi@192.168.25.8:/lib sysroot
+rsync -avz pi@192.168.25.8:/usr/include sysroot/usr
+rsync -avz pi@192.168.25.8:/usr/lib sysroot/usr
+rsync -avz pi@192.168.25.8:/opt/vc sysroot/opt
+</pre>
 
 * symlink 조정
  * 'wget https://raw.githubusercontent.com/riscv/riscv-poky/master/scripts/sysroot-relativelinks.py`
