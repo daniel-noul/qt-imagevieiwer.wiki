@@ -54,7 +54,7 @@ cd qtbase
 -sysroot ~/raspi/sysroot -opensource -confirm-license -make libs \
 -prefix /usr/local/qt5pi -extprefix ~/raspi/qt5pi -hostprefix ~/raspi/qt5 -v
 </pre>
- 
+  * OK !! 
 
 * linux-rpi3-g++로 시도 ! raspberrypi3에 맞는 설정인듯... 
  * Unknown CPU Architecture armv8을 아예 이해할 수 없는 상황인듯... 
@@ -121,3 +121,17 @@ sudo ln -s /opt/vc/lib/libGLESv2.so /usr/lib/arm-linux-gnueabihf/libGLESv2.so.2.
 
 * run 
  * ~/qopenglwidget 
+
+# QT Creator 설정
+* device
+* compiler 
+* debugger
+* qt version
+* build & run 
+
+# 리모트에서 실행하기 위해 
+* *.pro 에... 
+* <pre>
+target.path = /home/pi
+INSTALLS += target
+</pre>
