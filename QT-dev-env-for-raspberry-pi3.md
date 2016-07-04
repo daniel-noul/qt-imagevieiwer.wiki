@@ -3,7 +3,7 @@ https://wiki.qt.io/RaspberryPi2EGLFS 참고
 ## pi3 준비.. 
 
 * pi3 굽기 
- * `sudo dd if=2016-05-27-raspbian-jessie.img of=/dev/sdc bs=4M status=progress``
+ * `sudo dd if=2016-05-27-raspbian-jessie.img of=/dev/sdc bs=4M status=progress`
 
 * pi3 부팅
  * `sudo raspi-config` 
@@ -23,9 +23,11 @@ sudo chown pi:pi /usr/local/qt5pi
 
 ## Host 준비 
 * toolchain
- * 'mkdir ~/raspi`
- * 'cd ~/raspi`
- * 'git clone https://github.com/raspberrypi/tools`
+ * <pre>
+mkdir ~/raspi
+cd ~/raspi
+git clone https://github.com/raspberrypi/tools
+</pre>
 
 * sysroot 준비 
  * <pre>
@@ -36,9 +38,11 @@ rsync -avz pi@192.168.25.8:/opt/vc sysroot/opt
 </pre>
 
 * symlink 조정
- * 'wget https://raw.githubusercontent.com/riscv/riscv-poky/master/scripts/sysroot-relativelinks.py`
- * 'chmod +x sysroot-relativelinks.py`
- * './sysroot-relativelinks.py sysroot`
+ * <pre>
+wget https://raw.githubusercontent.com/riscv/riscv-poky/master/scripts/sysroot-relativelinks.py
+chmod +x sysroot-relativelinks.py
+./sysroot-relativelinks.py sysroot
+</pre>
 
 ## qtbase 5.7 빌드. 
 * qtbase 준비 
