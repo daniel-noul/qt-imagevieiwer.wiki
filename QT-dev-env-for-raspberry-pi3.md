@@ -81,7 +81,16 @@ Unable to determine architecture!</pre>
                       -device-option CROSS_COMPILE=/usr/bin/aarch64-linux-gnu- \
                       -sysroot /ssd/rpi/try2/sysroot -opensource -confirm-license -make libs \
                       -prefix /usr/local/qt5pi -extprefix /ssd/rpi/try2/raspi/qt5pi -hostprefix /ssd/rpi
+  * <pre>aarch64-linux-gnu-g++: error: unrecognized argument in option ‘-mabi=aapcs-linux’
+aarch64-linux-gnu-g++: note: valid arguments to ‘-mabi=’ are: ilp32 lp64
+aarch64-linux-gnu-g++: error: unrecognized command line option ‘-marm’
+aarch64-linux-gnu-g++: error: unrecognized command line option ‘-mfpu=vfp’
+aarch64-linux-gnu-g++: error: unrecognized command line option ‘-mfloat-abi=hard’
+Makefile:196: recipe for target 'arch.o' failed
+make: *** [arch.o] Error 1
+Unable to determine architecture!
 
+</pre>
 * rpi3를 지원하는 크로스컴파일러는 어디에 ??? 
 
 * make
