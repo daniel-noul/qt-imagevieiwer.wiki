@@ -47,7 +47,7 @@ cd qtbase</pre>
 -device-option CROSS_COMPILE=~/raspi/tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian/bin/arm-linux-gnueabihf- \
 -sysroot ~/raspi/sysroot -opensource -confirm-license -make libs \
 -prefix /usr/local/qt5pi -extprefix ~/raspi/qt5pi -hostprefix ~/raspi/qt5 -v</pre>
-  * OK !! 
+  * OK !! but, 32bit
 
 * linux-rpi3-g++로 시도 ! raspberrypi3에 맞는 설정인듯... 
  * Unknown CPU Architecture armv8을 아예 이해할 수 없는 상황인듯... 
