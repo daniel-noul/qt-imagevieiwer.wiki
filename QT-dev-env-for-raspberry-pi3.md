@@ -76,6 +76,12 @@ Makefile:538: recipe for target 'arch.o' failed
 make: *** [arch.o] Error 1
 Unable to determine architecture!</pre>
 
+* linux-rasp-pi-g++, aarch64-linux-gnu- 로 시도.. 
+ * <pre>./configure -release -opengl es2 -device linux-rasp-pi-g++ -c++std 11 \
+                      -device-option CROSS_COMPILE=/usr/bin/aarch64-linux-gnu- \
+                      -sysroot /ssd/rpi/try2/sysroot -opensource -confirm-license -make libs \
+                      -prefix /usr/local/qt5pi -extprefix /ssd/rpi/try2/raspi/qt5pi -hostprefix /ssd/rpi
+
 * rpi3를 지원하는 크로스컴파일러는 어디에 ??? 
 
 * make
